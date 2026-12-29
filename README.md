@@ -3,7 +3,7 @@
 Plan who runs what, in which room, on which day, when the timetable repeats every week or rotates over several weeks. One engine, three kinds of business out of the box: a **gym**, a **clinic** and **meeting rooms**. The words on screen follow the business (Class / Session / Meeting, Coach / Practitioner / Host, Member / Patient / Client), and every change is checked so a room or a person is never double-booked.
 
 - **Try it:** https://recurring-scheduler-production.up.railway.app. It's a playground: you get your own copy of the demo, so change anything. Switch demos in Settings.
-- **Specs:** [`k-docs/`](k-docs/README.md): product spec, technical spec, decisions, limits and roadmap.
+- **Specs:** [`archive/k-docs/`](archive/k-docs/README.md) (archived, written 8 Oct 2026): product spec, technical spec, decisions, limits and roadmap.
 - **Developer reference:** [`docs/TECHNICAL.md`](docs/TECHNICAL.md): usage, architecture, schema, API, deployment.
 
 ## What it does

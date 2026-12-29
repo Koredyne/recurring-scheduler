@@ -4,7 +4,7 @@ A scheduler for recurring sessions in rooms, for any business that runs a weekly
 
 - **Live (playground):** https://recurring-scheduler-production.up.railway.app — every visitor gets a private copy of the demo, so you can change anything.
 - **Code:** https://github.com/Koredyne/recurring-scheduler
-- **Full specs:** [`k-docs/`](../k-docs/README.md) — product spec, technical spec, decisions, limits and roadmap.
+- **Full specs:** [`archive/k-docs/`](../archive/k-docs/README.md) (archived, written 8 Oct 2026) — product spec, technical spec, decisions, limits and roadmap.
 - **Stack:** React 19 + Vite 8 + Tailwind CSS v4 + shadcn/ui on the front end; Node 24 with its built-in SQLite (`node:sqlite`) on the back end. No other server dependencies.
 
 ---
@@ -103,7 +103,7 @@ An unknown kind falls back to the gym words. The default settings are `{ kind: '
 | **Day changes keyed by date + slot + class** | A shared class is one real class; cancelling or moving it must affect every package that includes it. |
 | **Lanes by area, colour by activity, filter by coach/activity** | Area is the hard constraint, so it gets its own column: collisions are visible at a glance. Colour is for fast scanning. People and activities cut across areas, so they are filters rather than layout. |
 
-The full list, with the alternatives that were rejected, is in [`k-docs/03-decisions.md`](../k-docs/03-decisions.md).
+The full list, with the alternatives that were rejected, is in [`archive/k-docs/03-decisions.md`](../archive/k-docs/03-decisions.md).
 
 ---
 
@@ -637,4 +637,4 @@ A new database starts with the Gym demo. Set the business name, kind and currenc
 - **Single process, single file DB.** Fine for one business. Multiple locations or heavy concurrent use would call for Postgres and a proper API layer. Playground copies are held in memory by that one process.
 - **Bundle size.** The JS bundle is ~680 kB (~195 kB gzipped). Acceptable for an internal tool; code-splitting per tab would reduce it.
 
-See [`k-docs/04-limits-and-roadmap.md`](../k-docs/04-limits-and-roadmap.md) for the suggested roadmap.
+See [`archive/k-docs/04-limits-and-roadmap.md`](../archive/k-docs/04-limits-and-roadmap.md) for the suggested roadmap.
